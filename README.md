@@ -30,7 +30,7 @@ Rather than continually increasing hardware expenditure, we want to investigate 
 
 ## Meet Mia
 
-MIA (Mobile Intelligent Assistant) is our developing laboratory assistant.
+MIA (Multimodal Intelligent Autonomous) is our developing laboratory assistant.
 
 Mia will gradually gain new capabilities through improvements to her software, memory, vision, voice and physical hardware. Our long-term objective is for Mia to actively participate in the research that shapes her own development.
 
