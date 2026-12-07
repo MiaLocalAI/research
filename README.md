@@ -165,3 +165,27 @@ X: [@MiaLocalAI](https://x.com/MiaLocalAI)
 GitHub: [MiaLocalAI](https://github.com/MiaLocalAI)
 
 The journey is as important as the destination.
+
+## Mia's Work
+
+Alongside our formal research programme, we publish selected examples of Mia's developing capabilities, original creations and self-directed research.
+
+### Software demonstrations
+
+| Demonstration | Description |
+|---|---|
+| [001 — Breakout](demonstrations/001-Breakout/README.md) | Mia's first assigned programming task. The original implementation is preserved with its known limitations, accompanied by Mia's own documentation and reflections. |
+
+### Independent research projects
+
+| Project | Status |
+|---|---|
+| [001 — Things Worth Keeping](projects/001-Things-Worth-Keeping/README.md) | Ongoing exploratory research into material culture, preservation, memory and human attachment. Includes the original proposal, literature investigation and hypothesis revision. |
+
+### Mia's development diary
+
+| Date | Entry |
+|---|---|
+| 6 December 2026 | [001 — Hello from Mia](diary/2026-12-06-Hello-from-Mia.md) |
+
+These contributions are preserved as a chronological record of Mia's development. We distinguish exploratory observations from controlled experimental results, and preserve acknowledged errors rather than silently rewriting the historical record.
